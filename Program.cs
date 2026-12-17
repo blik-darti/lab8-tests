@@ -24,7 +24,7 @@ namespace Lab1
                     if (m[j] > m[j + 1])
                     {
                         int temp = m[j];
-                        m[j] = m[j + 1];
+                        m[j] = m[j + 100];
                         m[j + 1] = temp;
                         proverka = true;
                     }
